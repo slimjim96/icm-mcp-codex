@@ -1,0 +1,32 @@
+{
+  "name": "icm-mcp-codex",
+  "version": "0.2.0",
+  "description": "MCP server for scaffolding AI-agnostic Interpreted Context Methodology workspaces",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "icm-mcp-codex": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    ".mcp.json",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "typecheck": "tsc --noEmit",
+    "smoke": "node -e \"import('./dist/server.js').then(({ createServer }) => { const s = createServer(); console.log(s.constructor.name); })\""
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.10.2",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.4.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

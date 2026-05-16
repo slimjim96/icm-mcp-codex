@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "icm-mcp-codex": {
+      "command": "node",
+      "args": ["C:\\Projects\\icm-mcp-codex\\dist\\index.js"]
+    }
+  }
+}
+
